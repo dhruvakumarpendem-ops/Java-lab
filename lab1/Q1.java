@@ -1,3 +1,4 @@
+package lab1;
 class Node {
     int val;
     Node prev, next;
